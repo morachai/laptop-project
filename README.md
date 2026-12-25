@@ -58,7 +58,7 @@ laptop-project/
 ├── app/streamlit_app.py      Partie 6 : application d'aide à la décision
 ├── models/                   modèle entraîné (bonus)
 ├── outputs/                  tableaux produits par les scripts (cités dans le rapport)
-├── report/                   rapport, présentation, script vidéo, figures
+├── report/                   rapport, présentation, vidéo, figures
 └── tests/                    tests du parsing
 ```
 
@@ -76,5 +76,4 @@ laptop-project/
 
 * Rapport : `report/rapport.pdf` (source : `report/rapport.md`, régénérer avec `sh report/build_pdf.sh` depuis `report/`)
 * Présentation : `report/presentation.md`
-* Script de la démo vidéo : `report/script_video_demo.md`
 * Démo vidéo (5 min, sous-titrée) : `report/demo_video.mp4`
