@@ -1,0 +1,38 @@
+variable,type,signification,n_valeurs_distinctes,taux_manquants_%
+nom,catégorielle/texte,Intitulé commercial du modèle,602,0.0
+url,catégorielle/texte,Adresse de la fiche (identifiant),607,0.0
+reference,catégorielle/texte,Référence vendeur,601,1.0
+marque,catégorielle/texte,Fabricant harmonisé,19,0.0
+categorie,catégorielle/texte,Rayon du site (Gamer / Multimédia / Professionnel),3,0.0
+etat,catégorielle/texte,Neuf / Occasion / Reconditionné,3,0.0
+disponible,numérique,En stock le jour de la collecte,2,0.0
+prix_mad,numérique,Prix TTC affiché (MAD),266,0.0
+ancien_prix_mad,numérique,Prix barré avant remise (MAD),110,26.7
+cpu_modele,catégorielle/texte,Libellé du processeur,270,0.2
+cpu_serie_h,numérique,Variable créée (Partie 5),2,0.0
+cpu_marque,catégorielle/texte,Fabricant du CPU,4,0.0
+cpu_tier,numérique,Gamme CPU ordinale 1 (entrée) à 5 (très haut de gamme),5,0.0
+cpu_generation,numérique,Génération du CPU,16,0.0
+ram_go,numérique,Mémoire vive (Go),9,0.0
+ram_type,catégorielle/texte,Type de RAM,3,0.0
+stockage_go,numérique,Stockage total (Go),14,0.0
+ecran_pouces,numérique,Diagonale (pouces),23,0.0
+pixels_mp,numérique,Définition (mégapixels),45,0.0
+frequence_hz,numérique,Fréquence d'affichage (Hz),9,0.0
+gpu,catégorielle/texte,Carte graphique,106,0.2
+gpu_dedie,catégorielle/texte,Carte graphique dédiée (Oui/Non),2,0.0
+gpu_vram_go,numérique,Mémoire vidéo dédiée (Go),14,0.0
+os,catégorielle/texte,Système livré,3,0.0
+garantie_mois,numérique,Garantie (mois),8,0.0
+poids_kg,numérique,"Poids (kg), rarement publié",13,96.0
+autonomie_h,numérique,"Autonomie annoncée (h), rarement publiée",4,97.9
+source,catégorielle/texte,Site source,1,0.0
+date_collecte,catégorielle/texte,Date de collecte,1,0.0
+iforest_score,numérique,Score d'atypicité (Isolation Forest),485,0.0
+iforest_aberrant,numérique,Atypique selon Isolation Forest,2,0.0
+score_performance,numérique,Variable créée (Partie 5),343,0.0
+rapport_score_prix,numérique,Variable créée (Partie 5),577,0.0
+prix_par_go_ram,numérique,Variable créée (Partie 5),347,0.0
+remise_pct,numérique,Variable créée (Partie 5),426,0.0
+classe_budget,catégorielle/texte,Variable créée (Partie 5),5,0.0
+marque_premium,catégorielle/texte,Variable créée (Partie 5),2,0.0

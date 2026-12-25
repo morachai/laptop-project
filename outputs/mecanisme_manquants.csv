@@ -1,0 +1,9 @@
+variable,taux_%,prix_median_si_manquant,prix_median_si_present,p_value_MannWhitney,lecture
+cpu_generation,3.3,9499.0,8999.0,0.9179,compatible MCAR
+ecran_pouces,0.8,6490.0,8999.0,0.2343,compatible MCAR
+pixels_mp,4.8,16999.0,8990.0,0.0081,MAR probable (lié au prix)
+frequence_hz,1.3,9994.5,8999.0,0.4737,compatible MCAR
+gpu_vram_go,3.6,10395.0,8990.0,0.0427,MAR probable (lié au prix)
+garantie_mois,8.1,4590.0,9894.5,0.0,MAR probable (lié au prix)
+poids_kg,96.0,8990.0,13894.5,0.0086,MAR probable (lié au prix)
+autonomie_h,97.9,9394.5,6490.0,0.0074,MAR probable (lié au prix)

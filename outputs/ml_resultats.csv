@@ -1,0 +1,13 @@
+version,modele,F1macro_cv5_train,precision_test,rappel_test,F1_classe1_test,F1macro_test,exactitude_test
+toutes,Référence (classe majoritaire),0.341,0.0,0.0,0.0,0.354,0.549
+toutes,Régression logistique,0.75,0.75,0.873,0.807,0.811,0.811
+toutes,Arbre de décision (prof. 4),0.72,0.82,0.745,0.781,0.808,0.811
+toutes,KNN (k = 7),0.718,0.692,0.818,0.75,0.754,0.754
+selection,Référence (classe majoritaire),0.341,0.0,0.0,0.0,0.354,0.549
+selection,Régression logistique,0.697,0.75,0.764,0.757,0.777,0.779
+selection,Arbre de décision (prof. 4),0.729,0.809,0.691,0.745,0.781,0.787
+selection,KNN (k = 7),0.744,0.764,0.764,0.764,0.785,0.787
+acp,Référence (classe majoritaire),0.341,0.0,0.0,0.0,0.354,0.549
+acp,Régression logistique,0.678,0.694,0.782,0.735,0.745,0.746
+acp,Arbre de décision (prof. 4),0.709,0.754,0.782,0.768,0.785,0.787
+acp,KNN (k = 7),0.731,0.741,0.727,0.734,0.76,0.762

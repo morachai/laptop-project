@@ -1,0 +1,44 @@
+colonne,manquants_visibles,manquants_caches,taux_total_%
+ft_Stylet,606,0,99.8
+ft_Graphiques de processeur,606,0,99.8
+ft_Tension,606,0,99.8
+ft_Disque dur,606,0,99.8
+ft_Puce graphique,606,0,99.8
+ft_cycle,604,0,99.5
+ft_Taille de la mémoire,603,0,99.3
+ft_Mémoire vive (RAM),603,0,99.3
+ft_Taille de l'écran,603,0,99.3
+ft_Type de processeur,602,0,99.2
+ft_HDD,599,0,98.7
+ft_Résolution d'écran,596,0,98.2
+ft_Taille d'écran,596,0,98.2
+ft_Système installé,588,0,96.9
+ft_Norme du clavier,586,0,96.5
+ft_Capacité de disque,578,0,95.2
+ft_Stockage (SSD),574,0,94.6
+ft_Carte Graphique,553,0,91.1
+ft_Processeur,457,0,75.3
+ft_Carte graphique (GPU),383,0,63.1
+ft_Chipset graphique,279,0,46.0
+ft_Marque,123,0,20.3
+ft_Clavier,118,0,19.4
+ft_Disposition,102,0,16.8
+ft_Type de Processeur,79,0,13.0
+ancien_prix,51,0,8.4
+ft_Garantie,49,0,8.1
+ft_Système d'exploitation,46,0,7.6
+ft_SSD,37,0,6.1
+ft_Ecran,12,0,2.0
+etat,9,0,1.5
+ft_Fréquence verticale maxi,8,0,1.3
+reference,6,0,1.0
+ft_Capacité RAM,5,0,0.8
+ft_Gamme processeur,2,0,0.3
+disponibilite,0,0,0.0
+description,0,0,0.0
+marque,0,0,0.0
+prix,0,0,0.0
+url,0,0,0.0
+nom,0,0,0.0
+source,0,0,0.0
+date_collecte,0,0,0.0

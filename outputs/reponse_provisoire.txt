@@ -1,0 +1,7 @@
+Meilleur rapport score/prix par classe de budget (réponse provisoire) :
+- < 5k MAD : TOSHIBA PROTEGE X30-E-12D i7-8550U/32GB/1TB SSD — 3,790 MAD, score 46/100, 12.22 pts / 1000 MAD (Occasion)
+- 5-8k MAD : Lenovo ThinkPad T580 Intel Core I7-8650U/32 Go/1 TO/Nvidia MX150/15.6" 4K Ultra HD/4G LTE — 5,900 MAD, score 59/100, 10.03 pts / 1000 MAD (Occasion)
+- 8-12k MAD : LENOVO LOQ 15IAX9E Intel i5-12450HX/16GB DDR5/512GB SSD/15.6″ 144Hz/RTX 2050 4GB — 8,299 MAD, score 64/100, 7.68 pts / 1000 MAD (Neuf)
+- 12-18k MAD : Lenovo Legion 7 16IRX9 Intel i7 14650HX/16GB/1TB SSD/RTX4050/16" 165Hz — 14,990 MAD, score 76/100, 5.09 pts / 1000 MAD (Neuf)
+- > 18k MAD : Asus ROG STRIX-G16-G614JV-N3061W i7-13650HX/32GB/1TB SSD/RTX 4060 8Go TGP/ 16" (Sans emballage) — 18,499 MAD, score 76/100, 4.10 pts / 1000 MAD (Neuf)
+Rapport médian par classe : < 5k = 7.25, 5-8k = 5.64, 8-12k = 5.05, 12-18k = 4.15, > 18k = 2.92

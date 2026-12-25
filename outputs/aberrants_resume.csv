@@ -1,0 +1,6 @@
+methode,variable,borne_basse,borne_haute,n_aberrants
+"IQR 1,5",prix_mad,-8773.5,29262.5,29
+"IQR 1,5",ram_go,16.0,16.0,211
+"IQR 1,5",stockage_go,-256.0,1792.0,23
+"IQR 1,5",ecran_pouces,11.6,18.0,0
+Isolation Forest (5 %),prix+specs,,,31
